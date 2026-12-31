@@ -20,5 +20,5 @@ Landing page estática (HTML + CSS num arquivo só, sem build). Pronta para GitH
 
 - [x] WhatsApp confirmado: 16 99295-6215 (botões) e 16 99360-1822 (final da página e rodapé) — buscar por `wa.me` no `index.html`.
 - [x] Logo oficial aplicada.
-- [ ] Depois do primeiro cancelamento real, tirar o selo "Validado só em ambiente de teste" (classe `teste`) do `index.html`.
+- [x] Cancelamento validado por nota e em lote.
 - [x] Preço (R$ 149,90 por mês) e CNPJ na página.
