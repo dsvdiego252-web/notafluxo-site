@@ -19,5 +19,6 @@ Landing page estática (HTML + CSS num arquivo só, sem build). Pronta para GitH
 ## Antes de divulgar
 
 - [x] WhatsApp confirmado: 16 99295-6215 (botões) e 16 99360-1822 (final da página e rodapé) — buscar por `wa.me` no `index.html`.
-- [ ] Trocar o favicon/marca "NF" pela logo oficial quando tiver o arquivo.
+- [x] Logo oficial aplicada.
+- [ ] Emitir uma nota real com IBS/CBS e uma por procuração e conferir (o site cita os dois).
 - [ ] Definir se entra preço na página (hoje está só "solicitar demonstração").

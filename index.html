@@ -43,6 +43,7 @@
   .logo .mark{width:42px;height:42px;background:#fff;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:#0b2a3a;box-shadow:0 6px 20px rgba(34,197,94,.35)}
   .logo .mark img{width:88%;height:88%;object-fit:contain;border-radius:8px}
   .nav nav{display:flex;gap:30px;color:var(--muted);font-size:.95rem;font-weight:500}
+  .nav nav a,.nav .btn{white-space:nowrap}
   .nav nav a:hover{color:var(--text)}
   .btn{display:inline-flex;align-items:center;gap:8px;background:var(--grad);color:#03230f;font-weight:700;padding:14px 28px;border-radius:12px;transition:.25s;box-shadow:0 8px 28px rgba(34,197,94,.35)}
   .btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(34,197,94,.45)}
@@ -139,6 +140,7 @@
   .compare tr:last-child td{border-bottom:none}
 
   .faixa{background:linear-gradient(180deg,transparent,#0a223355,transparent)}
+  .arraste{display:none;color:var(--muted);font-size:.8rem;margin-top:8px}
   .legenda{text-align:center;color:var(--muted);font-size:.84rem;margin-top:18px}
   .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   .etapa{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px;align-items:center;margin-bottom:44px}
@@ -148,7 +150,7 @@
   .tela{background:#f4f7f9;color:#12242f;border-radius:14px;overflow-x:auto;box-shadow:0 20px 50px rgba(0,0,0,.35)}
   .plan{border-collapse:collapse;width:100%;font-size:.78rem;white-space:nowrap}
   .plan th{background:#e3f6ec;color:#14532d;text-align:left}
-  .plan th,.plan td{padding:11px 10px;border:1px solid #d5e0e6}
+  .plan th,.plan td{padding:11px 7px;border:1px solid #d5e0e6}
   .conf{padding:16px;display:grid;gap:10px}
   .cf{background:#fff;border:1px solid #d5e0e6;border-left:5px solid;border-radius:10px;padding:12px 16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;font-size:.92rem}
   .cf span{font-weight:600}
@@ -184,7 +186,7 @@
   footer{border-top:1px solid var(--line);padding:38px 0;color:var(--muted);font-size:.9rem}
   .fones{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 18px;color:var(--muted)}
   .final .fones{margin-top:20px}
-  .fones a{padding:10px 0;font-weight:600;color:var(--text);white-space:nowrap}
+  .fones a{padding:12px 0;font-weight:600;color:var(--text);white-space:nowrap}
   .fones a:hover{color:var(--green)}
   .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
 
@@ -192,13 +194,10 @@
   .js .reveal.in{opacity:1;transform:none}
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}.js .reveal{opacity:1;transform:none}}
 
+  @media(max-width:1120px){.etapa{grid-template-columns:minmax(0,1fr);gap:20px}.nav nav{display:none}.menu{display:block}.nav .logo{margin-right:auto}}
   @media(max-width:820px){
-    .nav nav{display:none}
-    .menu{display:block}
     .stats{grid-template-columns:1fr 1fr}
     .stat .n{font-size:1.55rem}
-    .nav .logo{margin-right:auto}
-    .etapa{grid-template-columns:minmax(0,1fr);gap:20px}
     .duas{grid-template-columns:1fr}
     .split{grid-template-columns:minmax(0,1fr)}
     section{padding:58px 0}
@@ -211,6 +210,10 @@
     .nav{padding-left:16px;padding-right:16px;gap:10px}
     .nav .logo{font-size:1.15rem;gap:9px}
     .nav .mark{width:36px;height:36px}
+    .nav .logo{min-height:44px}
+    .nav{position:relative}.menu{position:static}
+    .menu div{left:16px;right:16px;top:100%}
+    .arraste{display:block}
     .nav .btn{white-space:nowrap;padding:10px 14px;font-size:.92rem}
     .badge .dot{flex:none}
     .p-main{padding:18px 16px 20px}
@@ -220,7 +223,7 @@
     .p-cards .p-card:nth-child(n+3),.p-panel .p-row:nth-of-type(n+4){display:none}
     .compare th,.compare td{padding:12px 10px;font-size:.82rem}
   }
-  @media(max-width:350px){.compare th,.compare td{padding:10px 6px;font-size:.75rem}.nav .logo{font-size:1rem;gap:7px}.nav{gap:8px}.nav .btn{padding:10px 11px}}
+  @media(max-width:350px){.final-box .btn{padding:14px 12px;font-size:.93rem}.compare th,.compare td{padding:10px 6px;font-size:.75rem}.nav .logo{font-size:1rem;gap:7px}.nav{gap:8px}.nav .btn{padding:10px 11px}}
 </style>
 </head>
 <body>
@@ -252,7 +255,7 @@
       <a class="btn" href="https://wa.me/5516992956215?text=Ol%C3%A1!%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20do%20NotaFluxo." target="_blank" rel="noopener">Solicitar demonstração →</a>
       <a class="btn btn-ghost" href="#como-funciona">Ver como funciona</a>
     </div>
-    <p class="note">O certificado fica cifrado no computador do escritório. Nada é enviado ao governo sem a sua confirmação.</p>
+    <p class="note">O certificado fica cifrado no computador do escritório. Nenhuma nota é enviada ao governo sem a sua confirmação.</p>
 
     <div class="painel reveal">
       <div class="p-side">
@@ -268,7 +271,7 @@
         <div class="p-foot"><b>● Ambiente definido por prestador</b><br>Envio de DPS só com ação explícita em Emissão e Histórico<br>VERSÃO 2.1 · LOCAL</div>
       </div>
       <div class="p-main">
-        <div class="p-top"><span>Visão geral / Painel</span><span class="p-badge">● NADA É ENVIADO SEM O SEU CLIQUE</span></div>
+        <div class="p-top"><span>Visão geral / Painel</span><span class="p-badge">● NENHUMA NOTA SAI SEM O SEU CLIQUE</span></div>
         <p class="p-kicker">VISÃO GERAL</p>
         <div class="p-title"><h3>Painel</h3><span class="p-comp">Competência <i>12/2026 ▾</i> <i>Atualizar</i></span></div>
         <p class="p-sub">O que foi emitido, o que falta emitir e o que precisa de atenção.</p>
@@ -281,7 +284,7 @@
           <div class="p-row"><span><b>Clínica Vida Plena LTDA</b><small>42 notas em 12/2026</small></span><span class="p-tag">Emitido</span></div>
           <div class="p-row"><span><b>Studio Criativo MEI</b><small>18 notas em 12/2026 · 87% do teto anual</small></span><span class="p-tag wait">Atenção</span></div>
           <div class="p-row"><span><b>Advocacia Prado &amp; Associados</b><small>Sem notas em 12/2026</small></span><span class="p-tag wait">Pendente</span></div>
-          <p class="p-note">O limite conta só as notas de produção que este NotaFluxo enxerga. Clique num cartão ou numa etiqueta para abrir a tela correspondente.</p>
+          <p class="p-note">O limite soma notas emitidas, pendentes e feitas fora do NotaFluxo. Clique num cartão ou numa etiqueta para abrir a tela correspondente.</p>
         </div>
       </div>
     </div>
@@ -319,7 +322,7 @@
     <div class="etapa">
       <div class="et-txt"><span class="num">1</span><h3>Preencha uma planilha só</h3>
         <p>Baixe o modelo em Excel e use uma linha por serviço, misturando prestadores e tomadores. São 10 colunas obrigatórias; endereço, e-mail e retenções federais são opcionais.</p></div>
-      <div class="tela" tabindex="0" role="region" aria-label="Exemplo de planilha, role para o lado">
+      <div><div class="tela" tabindex="0" role="region" aria-label="Exemplo de planilha, role para o lado">
         <table class="plan">
           <thead><tr><th>Prestador</th><th>Tomador</th><th>Serviço</th><th>Valor</th><th>Competência</th><th>ISS retido</th></tr></thead>
           <tbody>
@@ -329,6 +332,8 @@
             <tr><td>Advocacia Prado</td><td>Construtora Lima</td><td>Advocacia</td><td>4.500,00</td><td>12/2026</td><td>Não</td></tr>
           </tbody>
         </table>
+        </div>
+        <span class="arraste">Arraste a planilha para o lado →</span>
       </div>
     </div>
 
@@ -344,7 +349,7 @@
 
     <div class="etapa">
       <div class="et-txt"><span class="num">3</span><h3>Confirme e acompanhe</h3>
-        <p>Veja a prévia, confirme e envie o lote. Se uma nota for recusada, as outras continuam, e o motivo informado pelo governo aparece na tela.</p></div>
+        <p>Com tudo cadastrado, são cerca de 6 cliques do arquivo ao envio do lote. Veja a prévia antes de confirmar. Se uma nota for recusada, as outras continuam, e o motivo informado pelo governo aparece na tela.</p></div>
       <div class="tela conf">
         <div class="cf ok"><b>Condomínio Ipê · R$ 1.200,00</b><span>Aceita · PDF e XML disponíveis</span></div>
         <div class="cf ok"><b>Maria Souza · R$ 350,00</b><span>Aceita · PDF e XML disponíveis</span></div>
@@ -379,8 +384,8 @@
       <p>O NotaFluxo reúne num só lugar o que o escritório costuma controlar em portais e planilhas separados.</p>
       <ul class="check">
         <li><b>Um plano só</b> — sem multiplicar a assinatura por cliente.</li>
-        <li><b>Cliente sem certificado?</b> Emita por procuração eletrônica, com o A1 do escritório.</li>
-        <li><b>Limite do MEI mais completo</b> — soma o que foi emitido, o que está pendente e as notas feitas fora do NotaFluxo.</li>
+        <li><b>Cliente sem certificado?</b> O sistema aceita procuração eletrônica, com o A1 do escritório.</li>
+        <li><b>Limite do MEI com as notas de fora</b> — soma o que foi emitido, o que está pendente e as notas feitas fora do NotaFluxo.</li>
         <li><b>Certificados com você</b> — cifrados no computador do escritório.</li>
         <li><b>Atendimento humano</b> — suporte pelo WhatsApp e implantação assistida.</li>
       </ul>
@@ -461,14 +466,14 @@
     <p class="kicker">Dúvidas frequentes</p>
     <h2>Perguntas e respostas</h2>
     <div class="faq">
-      <details><summary>Serve para qualquer município?</summary><p>O NotaFluxo emite pelo Sistema Nacional NFS-e e não se conecta ao sistema próprio de prefeituras. Ele serve quando o prestador pode emitir pelo Emissor Nacional. Na demonstração, verificamos o caso dos seus clientes.</p></details>
-      <details><summary>Quais regimes são atendidos?</summary><p>MEI e Simples Nacional, inclusive o híbrido, que o escritório marca no cadastro. O regime normal tem atendimento parcial: ainda não há retenção de PIS e COFINS. Exportação de serviço também não é atendida.</p></details>
+      <details><summary>Serve para qualquer município?</summary><p>O NotaFluxo emite pelo Sistema Nacional NFS-e não se conecta ao sistema próprio de prefeituras e não verifica sozinho se o município aceita. Ele serve quando o prestador pode emitir pelo Emissor Nacional. Na demonstração, verificamos o caso dos seus clientes.</p></details>
+      <details><summary>Quais regimes são atendidos?</summary><p>MEI e Simples Nacional, inclusive o híbrido, que o escritório marca no cadastro. O regime normal tem atendimento parcial: ainda não há retenção de PIS e COFINS. Exportação de serviço e ISS retido por intermediário também não são atendidos.</p></details>
       <details><summary>Preciso pagar por cada cliente?</summary><p>Não. É um plano só para a carteira inteira, sem multiplicar a assinatura por empresa prestadora. Fale com a gente para conhecer as condições.</p></details>
-      <details><summary>Preciso do certificado de cada cliente?</summary><p>Não necessariamente. Você pode usar o A1 do prestador ou emitir por procuração eletrônica, com o A1 do escritório. Certificado A3 não é aceito.</p></details>
+      <details><summary>Preciso do certificado de cada cliente?</summary><p>Não necessariamente. Você pode usar o A1 do prestador ou emitir por procuração eletrônica, com o A1 do escritório. Na implantação, conferimos o seu caso com uma nota de teste. Certificado A3 não é aceito.</p></details>
       <details><summary>O que acontece se uma nota for recusada?</summary><p>Ela aparece como recusada, com o motivo informado pelo governo, e as outras do lote continuam. Depois da correção, você monta uma nova.</p></details>
       <details><summary>Como o limite do MEI é calculado?</summary><p>O sistema soma as notas emitidas, as pendentes e as feitas fora do NotaFluxo que constam no Sistema Nacional. Receitas sem nota não entram na conta e precisam ser acompanhadas à parte.</p></details>
-      <details><summary>Meus dados ficam na nuvem?</summary><p>A base e os certificados ficam no seu computador, sem servidor nosso. Se houver OneDrive, o backup diário vai para ele cifrado. Veja a lista completa do que sai na <a href="#seguranca">seção de segurança</a>.</p></details>
-      <details><summary>O que preciso para instalar?</summary><p>Um computador com Windows, navegador e internet. O sistema usa o Node.js, um programa gratuito, e a implantação é assistida: ajudamos a instalar, cadastrar e emitir o primeiro lote.</p></details>
+      <details><summary>Meus dados ficam na nuvem?</summary><p>A base e os certificados ficam no seu computador, sem servidor nosso. O certificado e a senha são cifrados; cadastros e notas não são, então proteja o acesso ao computador. Se houver OneDrive, o backup diário vai para ele cifrado. Veja a lista completa do que sai na <a href="#seguranca">seção de segurança</a>.</p></details>
+      <details><summary>O que preciso para instalar?</summary><p>Um computador com Windows, navegador e internet. O sistema usa o Node.js (versão 24 ou superior), que é gratuito, e uma janela dele fica aberta durante o uso. A implantação é assistida: ajudamos a instalar, cadastrar e emitir o primeiro lote.</p></details>
       <details><summary>Posso usar em mais de um computador?</summary><p>Sim, mas cada computador tem base, usuários e histórico próprios, sem sincronização entre eles. Por isso, cada prestador deve ser emitido em um só.</p></details>
       <details><summary>Como começo?</summary><p>Chame no WhatsApp e solicite uma demonstração.</p></details>
     </div>
@@ -491,7 +496,7 @@
     <a class="logo" href="#" style="font-size:1.15rem"><span class="mark" style="width:34px;height:34px"><img src="logo.png" alt="NotaFluxo"></span>NotaFluxo</a>
     <span>Emissão de NFS-e em lote para escritórios e prestadores.</span>
     <span class="fones"><a href="https://wa.me/5516992956215?text=Ol%C3%A1!%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20do%20NotaFluxo." target="_blank" rel="noopener">(16) 99295-6215</a><a href="https://wa.me/5516993601822?text=Ol%C3%A1!%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20do%20NotaFluxo." target="_blank" rel="noopener">(16) 99360-1822</a></span>
-    <span>© <span id="ano"></span> NotaFluxo</span>
+    <span>© <span id="ano">2026</span> NotaFluxo</span>
   </div>
 </footer>
 
@@ -500,6 +505,9 @@ document.getElementById('ano').textContent=new Date().getFullYear();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 document.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>a.closest('details').open=false));
+const menu=document.querySelector('.menu');
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){menu.open=false;menu.querySelector('summary').focus()}});
+document.addEventListener('click',e=>{if(!menu.contains(e.target))menu.open=false});
 </script>
 </body>
 </html>
