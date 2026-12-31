@@ -20,5 +20,5 @@ Landing page estática (HTML + CSS num arquivo só, sem build). Pronta para GitH
 
 - [x] WhatsApp confirmado: 16 99295-6215 (botões) e 16 99360-1822 (final da página e rodapé) — buscar por `wa.me` no `index.html`.
 - [x] Logo oficial aplicada.
-- [ ] Emitir uma nota real com IBS/CBS e uma por procuração e conferir (o site cita os dois).
+- [ ] Depois da primeira nota real com IBS/CBS, procuração e cancelamento, tirar o selo "Validado só em ambiente de teste" (classe `teste`) do `index.html`.
 - [ ] Definir se entra preço na página (hoje está só "solicitar demonstração").
