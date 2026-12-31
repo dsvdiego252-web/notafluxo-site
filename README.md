@@ -18,6 +18,6 @@ Landing page estática (HTML + CSS num arquivo só, sem build). Pronta para GitH
 
 ## Antes de divulgar
 
-- [ ] Confirmar o WhatsApp dos botões (hoje: 16 99295-6215) — buscar por `wa.me` no `index.html`.
+- [x] WhatsApp confirmado: 16 99295-6215 (botões) e 16 99360-1822 (final da página e rodapé) — buscar por `wa.me` no `index.html`.
 - [ ] Trocar o favicon/marca "NF" pela logo oficial quando tiver o arquivo.
 - [ ] Definir se entra preço na página (hoje está só "solicitar demonstração").
