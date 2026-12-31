@@ -107,7 +107,9 @@
   h2{font-size:clamp(1.8rem,3.8vw,2.5rem);letter-spacing:-1px;font-weight:800;text-align:center;margin-bottom:14px;line-height:1.2}
   .sub{color:var(--muted);text-align:center;max-width:660px;margin:0 auto 50px;font-size:1.05rem}
 
-  #funcionalidades .grid{grid-template-columns:repeat(5,1fr);gap:16px}#funcionalidades .card{padding:24px 20px}
+  #funcionalidades .grid{grid-template-columns:repeat(4,1fr)}
+  .grid.tres{grid-template-columns:repeat(3,1fr)}.tres .check{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}.tres .check li{font-size:.94rem;padding:7px 0 7px 34px}.tres .check li::before{top:7px}
+  @media(max-width:980px){.grid.tres{grid-template-columns:minmax(0,1fr)}}
   @media(max-width:1120px){#funcionalidades .grid{grid-template-columns:1fr 1fr}}
   @media(max-width:560px){#funcionalidades .grid{grid-template-columns:1fr}}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
@@ -243,14 +245,14 @@
     <a class="logo" href="#"><span class="mark"><img src="logo.png" alt="NotaFluxo"></span>NotaFluxo</a>
     <nav>
       <a href="#como-funciona">Como funciona</a>
-      <a href="#no-dia-a-dia">No dia a dia</a>
+      <a href="#controle">Controle</a>
       <a href="#diferenciais">Diferenciais</a>
       <a href="#funcionalidades">Funcionalidades</a>
       <a href="#preco">Preço</a>
       <a href="#faq">Dúvidas</a>
     </nav>
     <details class="menu"><summary aria-label="Abrir menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
-      <div><a href="#como-funciona">Como funciona</a><a href="#no-dia-a-dia">No dia a dia</a><a href="#diferenciais">Diferenciais</a><a href="#funcionalidades">Funcionalidades</a><a href="#preco">Preço</a><a href="#faq">Dúvidas</a></div>
+      <div><a href="#como-funciona">Como funciona</a><a href="#controle">Controle</a><a href="#no-dia-a-dia">No dia a dia</a><a href="#diferenciais">Diferenciais</a><a href="#funcionalidades">Funcionalidades</a><a href="#preco">Preço</a><a href="#faq">Dúvidas</a></div>
     </details>
     <a class="btn" href="https://wa.me/5516992956215?text=Ol%C3%A1!%20Quero%20conhecer%20o%20NotaFluxo%20para%20meu%20escrit%C3%B3rio." target="_blank" rel="noopener"><span class="longo">Falar com nosso suporte</span><span class="curto">WhatsApp</span></a>
   </div>
@@ -261,7 +263,7 @@
   <div class="wrap" style="position:relative">
     <span class="badge"><span class="dot"></span> Para escritórios de contabilidade — e prestadores que emitem muito</span>
     <h1>Emita NFS-e de vários clientes com <span class="hl">uma única planilha</span>.</h1>
-    <p class="lead">Confira o lote antes de enviar. <b style="color:var(--text)">Um plano só, sem cobrança por cliente</b> — pelo Sistema Nacional NFS-e, sem entrar prestador por prestador no portal.</p>
+    <p class="lead">Confira o lote antes de enviar. <b style="color:var(--text)">Um plano só, sem cobrança por cliente</b> — e controle o limite do MEI e do Simples, os certificados e as notas de fora.</p>
     <div class="cta">
       <a class="btn" href="https://wa.me/5516992956215?text=Ol%C3%A1!%20Quero%20uma%20demonstra%C3%A7%C3%A3o%20do%20NotaFluxo." target="_blank" rel="noopener">Solicitar demonstração →</a>
       <a class="btn btn-ghost" href="#como-funciona">Ver como funciona</a>
@@ -371,7 +373,23 @@
   </div>
 </section>
 
-<section id="no-dia-a-dia">
+<section id="controle">
+  <div class="wrap reveal">
+    <p class="kicker">Controle da carteira</p>
+    <h2>O NotaFluxo emite e também controla</h2>
+    <p class="sub">Limites, certificados e notas de todos os clientes, no mesmo sistema.</p>
+    <div class="grid tres">
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16M8 15l4-4 3 2 5-6"/></svg></div><h3>Limite do MEI e do Simples Nacional</h3><p>Acompanhe quanto cada cliente já faturou no ano e receba o alerta antes de ele passar do limite.</p>
+        <ul class="check"><li>Soma notas emitidas, pendentes e feitas fora</li><li>Gráfico mês a mês de cada prestador</li><li>Limite proporcional no ano de abertura</li></ul></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h3>Controle de certificados</h3><p>Veja todos os certificados em ordem de vencimento e renove antes de a emissão parar.</p>
+        <ul class="check"><li>Aviso 30 dias antes de vencer</li><li>Validade das procurações na mesma tela</li><li>Certificado e senha cifrados</li></ul></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.500-3.500L4 9M4 4v5h5M4 13a8 8 0 0 0 14.500 3.500L20 15M20 20v-5h-5"/></svg></div><h3>Notas emitidas em outros lugares</h3><p>O NotaFluxo puxa do Sistema Nacional as notas que seus clientes emitiram fora dele.</p>
+        <ul class="check"><li>Também traz as recebidas e as canceladas</li><li>Busca diária, com o sistema em uso</li><li>1.268 notas de fora já trazidas em um escritório</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="no-dia-a-dia" class="faixa">
   <div class="wrap reveal">
     <p class="kicker">No dia a dia</p>
     <h2>Feito para quem está fechando o mês</h2>
@@ -387,7 +405,7 @@
   </div>
 </section>
 
-<section id="diferenciais" class="faixa">
+<section id="diferenciais">
   <div class="wrap split reveal">
     <div>
       <p class="kicker">Diferenciais</p>
@@ -413,17 +431,15 @@
   </div>
 </section>
 
-<section id="funcionalidades">
+<section id="funcionalidades" class="faixa">
   <div class="wrap reveal">
     <p class="kicker">Funcionalidades</p>
     <h2>Muito além de emitir</h2>
     <p class="sub">Do contrato mensal ao relatório de faturamento. O que ainda não foi usado em nota real está marcado.</p>
     <div class="grid">
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5M8 11l2 2 4-4"/></svg></div><h3>Conferência do regime</h3><p>Compare o regime de todos os clientes de uma vez com a base pública da Receita, que pode ter atraso.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Contratos recorrentes</h3><p>Cadastre valor, serviço e dia. A nota do mês aparece pronta para emitir, com o mês já escrito no texto.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.500-3.500L4 9M4 4v5h5M4 13a8 8 0 0 0 14.500 3.500L20 15M20 20v-5h-5"/></svg></div><h3>Notas feitas fora</h3><p>Traz do Sistema Nacional as notas emitidas fora do NotaFluxo, as recebidas e as canceladas.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></div><h3>PDF e XML por e-mail</h3><p>Com o Gmail configurado, o tomador e o prestador recebem os arquivos automaticamente.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16M8 15l4-4 3 2 5-6"/></svg></div><h3>Limites do MEI e do Simples</h3><p>Acompanhe o faturamento do ano e receba o alerta antes de o cliente passar do limite.</p></div>
-      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h3>Aviso de certificado</h3><p>O sistema avisa 30 dias antes do vencimento, para dar tempo de renovar.</p></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 18 12-12"/><circle cx="7.500" cy="7.500" r="2.500"/><circle cx="16.500" cy="16.500" r="2.500"/></svg></div><h3>IBS e CBS na nota</h3><p>Sugere os códigos a partir das tabelas oficiais. A decisão é do contador.</p><span class="teste">Aceito no ambiente oficial de teste</span></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m6 6 12 12"/></svg></div><h3>Cancelamento com senha</h3><p>Cancele a nota pelo próprio sistema, com uma senha separada para essa ação.</p><span class="teste">Validado só em ambiente de teste</span></div>
       <div class="card"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h4"/></svg></div><h3>Relatórios</h3><p>Faturamento por prestador e por tomador, em CSV ou PDF, e gráfico que mostra o mês em que o limite foi passado.</p></div>
