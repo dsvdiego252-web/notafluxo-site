@@ -1,0 +1,4 @@
+# Publica só os arquivos do site, sem README nem .claude
+[build]
+  command = "mkdir -p dist && cp *.html *.png *.jpg dist/"
+  publish = "dist"
